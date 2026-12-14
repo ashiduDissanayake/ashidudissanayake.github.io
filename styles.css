@@ -463,8 +463,8 @@ h1 {
   @view-transition { navigation: none; }
 }
 
-.portrait .image-frame { aspect-ratio: 1.12; background-color: #fbfbff; }
-.portrait .image-frame img { object-fit: cover; object-position: 50% 42%; transform: scale(1.028); }
+.portrait .image-frame { aspect-ratio: 1.12; }
+.portrait .image-frame img { object-position: 50% 35%; filter: saturate(.82); }
 .portrait .image-frame::after { background: linear-gradient(165deg, #b6c8f00b, transparent 52%, #0a14251c); }
 
 .more-projects { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; margin-top: 1.25rem; }
